@@ -1,5 +1,6 @@
 # skill-muse-2-obsidian-chat-bubble
 A muse skill，让Muse将对话转换为Obsidian插件 Chat Bubble Renderer 支持的格式，做到接近Muse手机界面或者微信聊天界面的显示效果。
+
 让Muse将对话转换为Obsidian插件 Chat Bubble Renderer 支持的格式，做到接近Muse手机界面或者微信聊天界面的显示效果。
 安装插件，离线对话放到Obsidian仓库里，进入阅读模式插件自动渲染为微信风格气泡对话框。
 可手动操作。在右下角菜单-打开命令面板-输入chat筛选，就可以看到渲染为聊天气泡，退出聊天气泡。
