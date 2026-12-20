@@ -1,0 +1,265 @@
+/* ===========================
+   聊天气泡 Claude 风格
+   ===========================
+
+   按空白模板的结构写，间距与宽度和 Muse 版一样，颜色为 Claude 暖米色风格
+   名字行下间距与消息间距保持插件默认
+   字号在插件默认基础上统一加 3px
+   只收已经用到的参数，其余用到时再补充
+   与另外几份 CSS 不要同时启用
+   =========================== */
+
+
+/* ── 间距 ── */
+.chat-bubble-content {
+  padding-left: 16px !important;
+  /* 左边距，插件默认 20px */
+  padding-right: 16px !important;
+  /* 右边距，插件默认 20px */
+}
+
+.chat-container {
+  gap: 10px !important;
+  /* 消息间距，插件默认 10px */
+}
+
+.chat-msg.other + .chat-msg.self,
+.chat-msg.self + .chat-msg.other {
+  margin-top: 6px !important;
+  /* 换人时额外间距，插件默认无，合计 16px */
+}
+
+.chat-msg {
+  row-gap: 5px !important;
+  /* 框与框间距，插件默认无 */
+}
+
+
+/* ── 页面背景 ── */
+.chat-bubble-overlay {
+  background: #f5f0e8 !important;
+  /* 背景，插件默认跟随主题背景色 */
+}
+
+
+/* ── 文字气泡通用（消息整体宽度、字号、行高，双方都生效） ── */
+.chat-msg {
+  max-width: 90% !important;
+  /* 消息整体宽度，插件默认 85% */
+}
+
+.chat-msg .chat-bubble {
+  border-radius: 12px !important;
+  /* 圆角，插件默认 12px */
+  font-size: 17px !important;
+  /* 字号，插件默认 14px */
+  line-height: 1.65 !important;
+  /* 行高，插件默认 1.65 */
+}
+
+
+/* ── 对方名字行（左） ── */
+.chat-msg.other .chat-meta {
+  font-size: 14px !important;
+  /* 字号，插件默认 11px */
+  color: #c15f3c !important;
+  /* 颜色，插件默认跟随主题灰色 */
+  margin-bottom: 3px !important;
+  /* 下间距，插件默认 3px */
+}
+
+
+/* ── 我的名字行（右） ── */
+.chat-msg.self .chat-meta {
+  font-size: 14px !important;
+  /* 字号，插件默认 11px */
+  color: #8a7f72 !important;
+  /* 颜色，插件默认跟随主题灰色 */
+  margin-bottom: 3px !important;
+  /* 下间距，插件默认 3px */
+}
+
+
+/* ── 对方气泡（左） ── */
+.chat-msg.other .chat-bubble {
+  border-bottom-left-radius: 4px !important;
+  /* 左下圆角，插件默认 4px */
+  background: #fff !important;
+  /* 背景，插件默认跟随主题次要背景色 */
+  color: #1f1e1d !important;
+  /* 文字，插件默认跟随主题正文色 */
+}
+
+
+/* ── 我的气泡（右） ── */
+.chat-msg.self .chat-bubble {
+  border-bottom-right-radius: 4px !important;
+  /* 右下圆角，插件默认 4px */
+  background: #e8dcc8 !important;
+  /* 背景，插件默认微信绿：#e8dcc8 */
+  color: #1f1e1d !important;
+  /* 文字，插件默认纯黑：#000 */
+}
+
+
+/* ── 图片框 ── */
+.chat-bare-img {
+  border-radius: 8px !important;
+  /* 圆角，插件默认 8px */
+  max-width: 320px !important;
+  /* 最大宽度，插件默认 200px */
+  max-height: 360px !important;
+  /* 最大高度，插件默认 200px */
+}
+
+
+/* ── 视频框 ── */
+.chat-bare-video {
+  border-radius: 8px !important;
+  /* 圆角，插件默认 8px */
+  max-width: 320px !important;
+  /* 最大宽度，插件默认 280px */
+  max-height: 360px !important;
+  /* 最大高度，插件默认 200px */
+}
+
+
+/* ── 语音框 ── */
+.chat-audio-msg {
+  border-radius: 12px !important;
+  /* 圆角，插件默认 12px */
+  font-size: 17px !important;
+  /* 字号，插件默认 14px */
+}
+
+.chat-audio-msg.other {
+  border-bottom-left-radius: 4px !important;
+  /* 左下圆角，插件默认 4px */
+  background: #fff !important;
+  /* 对方背景，插件默认跟随主题次要背景色 */
+  color: #1f1e1d !important;
+  /* 对方文字，插件默认跟随主题正文色 */
+}
+
+.chat-audio-msg.self {
+  border-bottom-right-radius: 4px !important;
+  /* 右下圆角，插件默认 4px */
+  background: #e8dcc8 !important;
+  /* 我的背景，插件默认微信绿：#e8dcc8 */
+  color: #1f1e1d !important;
+  /* 我的文字，插件默认纯黑：#000 */
+}
+
+
+/* ── 文件卡片 ── */
+.chat-file-card {
+  border-radius: 8px !important;
+  /* 圆角，插件默认 8px */
+  width: 100% !important;
+  /* 宽度，插件默认 360px */
+}
+
+.chat-msg.other .chat-file-card {
+  background: #fff !important;
+  /* 对方背景，插件默认跟随主题背景色 */
+}
+
+.chat-msg.self .chat-file-card {
+  background: #e8dcc8 !important;
+  /* 我的背景，插件默认跟随主题背景色 */
+}
+
+.chat-file-name {
+  font-size: 17px !important;
+  /* 文件名字号，插件默认 14px */
+  color: #1f1e1d !important;
+  /* 文件名颜色，插件默认跟随主题正文色 */
+}
+
+.chat-file-size {
+  font-size: 14px !important;
+  /* 文件大小字号，插件默认 11px */
+  color: #8a7f72 !important;
+  /* 文件大小颜色，插件默认跟随主题灰色 */
+}
+
+
+/* ── 合并转发卡片 ── */
+.chat-forward-card {
+  border-radius: 8px !important;
+  /* 圆角，插件默认 8px */
+  background: #fff !important;
+  /* 背景，插件默认跟随主题背景色 */
+  color: #1f1e1d !important;
+  /* 文字，插件默认跟随主题正文色 */
+}
+
+.chat-forward-card .forward-title {
+  font-size: 18px !important;
+  /* 标题字号，插件默认 15px */
+  color: #1f1e1d !important;
+  /* 标题颜色，插件默认跟随主题正文色 */
+}
+
+.forward-preview-line {
+  font-size: 15px !important;
+  /* 预览字号，插件默认 12px */
+  color: #8a7f72 !important;
+  /* 预览颜色，插件默认跟随主题灰色 */
+}
+
+
+/* ===========================
+   参考注释
+   ===========================
+
+   插件默认值
+   对方气泡跟随主题次要背景色，亮色主题浅灰：约 #f5f5f5，暗色主题深灰：约 #2a2a2a
+   对方气泡文字跟随主题正文色，亮色主题深灰黑：约 #222，暗色主题浅灰白：约 #dcdcdc
+
+   背景色备选，按推荐顺序
+   标准粉 #ffc0cb
+   浅粉 #ffe4e9
+   蜜桃粉 #ffd1dc
+   稍深粉 #ffb3c6
+   淡紫 #d9c2ff
+   微信蓝 #95d5ec
+   淡黄 #ffe9a8
+   纯白 #fff
+   浅灰 #e5e5ea
+
+   文字色备选
+   纯黑 #000
+   近黑 #1a1a1a
+   炭灰 #2c2c2c
+   深灰 #333
+   中灰 #555
+   深褐 #4a3728
+   深蓝 #1a3a5c
+   深紫 #3d2c5e
+
+   名字行推荐色
+   对方深粉 #c2185b
+   我的深绿 #2e7d32
+   对方备选 #d6336c、#ad1457
+   我的备选 #388e3c、#1b5e20
+   统一灰色 #777
+
+   粉、紫、黄、蓝和微信绿对比清楚，优先这几类
+   成套配色备选，按推荐顺序，背景在前，文字在后
+   樱花粉 #ffd1dc / #7a1f3d
+   淡雅紫 #e6dcf5 / #3d2c5e
+   奶油黄 #fff3c4 / #5c4a1a
+   焦糖橘 #ffd9c0 / #5c3a1a
+   雾霾蓝 #b8d0e8 / #1a3a5c
+   莫兰迪灰蓝 #c8d5e0 / #2c3e50
+   纯白 #fff / #191919
+   浅灰 #e5e5ea / #000
+   云朵白 #f5f5f5 / #333
+   清新薄荷 #d4f5e9 / #1a4d3a
+   抹茶绿 #d9edc8 / #2d4a1a
+   最后两套和微信绿接近，左右容易分不清
+
+   改完保存后如果没有生效，在设置的外观里把 CSS 代码片段开关关掉再打开
+
+   ========================== */
