@@ -1,0 +1,8 @@
+name: "conversation_offline_conversion"
+title: "对话离线转换"
+description: "用户主动要求把历史对话离线转换、更新或打包时，把对话生成可在 Obsidian 里用气泡界面查看的文件夹；不主动新建或更新，普通聊天记录查询不用；交给新窗口继续任务走对话交接。"
+category: "Work and knowledge"
+include_in_prompt: false
+skill_improvement:
+  managed: true
+  status: active

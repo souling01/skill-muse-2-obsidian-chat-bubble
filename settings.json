@@ -1,0 +1,8 @@
+{
+ "user_name": "user",
+ "assistant_name": "muse",
+ "timezone": "UTC+8",
+ "root_folder": "workspace/muse2obsidian",
+ "package_folder": "workspace/your_files",
+ "show_package_folder": true
+}
