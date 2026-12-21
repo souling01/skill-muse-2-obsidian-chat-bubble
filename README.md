@@ -21,3 +21,6 @@ Chat Bubble Renderer可以在Obsidian社区插件市场安装使用。
 
 插件仓库地址：
 https://github.com/bruce2431/obsidian-chat-bubble-renderer
+
+学习社区：
+https://linux.do
